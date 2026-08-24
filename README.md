@@ -3,9 +3,8 @@
 A small, dependency-free Python reference implementation for putting a human
 review boundary between machine output and downstream export.
 
-> **Publication/licensing note:** this repository intentionally has **no
-> software license**. See [NO-LICENSE.md](NO-LICENSE.md). Public visibility is
-> not permission to copy, modify, or redistribute the code.
+> **License:** [Apache License 2.0](LICENSE). Contributions intentionally
+> submitted for inclusion are accepted under the same license.
 
 This is an independent, clean-room showcase. It contains original generic code
 and synthetic fixtures only. It is not affiliated with or endorsed by any
